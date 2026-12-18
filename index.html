@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Погода</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+
+    <aside class="left">
+      <form class="search" id="form">
+        <input id="city" placeholder="Город" value="Москва">
+      </form>
+      <div class="error" id="error"></div>
+
+      <div class="big-icon" id="icon">☁️</div>
+      <div class="temp"><span id="temp">--</span><sup>°C</sup></div>
+
+      <div class="place">
+        <span id="name">—</span>
+        <span id="weekday">—</span>
+      </div>
+
+      <ul class="info">
+        <li>🌧️ <span id="desc">—</span></li>
+        <li>🌡️ Мин. температура: <span id="min">—</span></li>
+        <li>🔥 Макс. температура: <span id="max">—</span></li>
+      </ul>
+    </aside>
+
+    <main class="right">
+      <div class="days" id="days"></div>
+
+      <h2>Обзор дня</h2>
+      <div class="overview">
+        <div class="card">
+          <small>Качество воздуха</small>
+          <b id="aqi">—</b>
+          <span class="status" id="aqiText"></span>
+        </div>
+        <div class="card">
+          <small>УФ-индекс</small>
+          <b id="uv">—</b>
+          <span class="status" id="uvText"></span>
+        </div>
+        <div class="card">
+          <small>Давление (гПа)</small>
+          <b id="pressure">—</b>
+          <span class="status" id="pressureText"></span>
+        </div>
+      </div>
+
+      <div class="bottom">
+        <div class="card">
+          <small>Вероятность осадков сегодня</small>
+          <svg id="chart" viewBox="0 0 300 80" preserveAspectRatio="none"></svg>
+        </div>
+        <div class="card">
+          <small>Восход и закат</small>
+          <div class="sun">🌅 Восход <b id="sunrise">—</b></div>
+          <div class="sun">🌇 Закат <b id="sunset">—</b></div>
+        </div>
+      </div>
+    </main>
+
+  </div>
+  <footer class="footer">
+    <img src="qr-code.png" alt="QR-код">
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
